@@ -1,5 +1,5 @@
 import { defineConfig } from "sanity"
-import { deskTool } from "sanity/desk"
+import { structureTool } from "sanity/structure"
 
 import {
   sanityDataset,
@@ -14,7 +14,7 @@ export default defineConfig({
   projectId: sanityProjectId || "missing-project-id",
   dataset: sanityDataset || "production",
   basePath: sanityStudioPath,
-  plugins: [deskTool()],
+  plugins: [structureTool()],
   schema: {
     types: schemaTypes,
   },
