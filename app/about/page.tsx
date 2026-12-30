@@ -1,9 +1,16 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 
 import { BookConsultation } from "@/components/book-consultation";
 import { StatsCounter } from "@/components/stats-counter";
 import { HeroSectionWithOverlay } from "@/components/hero-section-with-overlay";
+
+export const metadata: Metadata = {
+  title: "About Us | LUDent",
+  description:
+    "Meet LUDent, a modern dental clinic where advanced technologies are combined with an individual approach to each patient.",
+};
 
 export default function AboutPage() {
   return (

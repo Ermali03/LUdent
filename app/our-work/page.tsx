@@ -12,7 +12,7 @@ import type { DentalCase } from "@/lib/sanity/types";
 export const metadata: Metadata = {
   title: "Our Work | LUDent",
   description:
-    "Explore real dental before-and-after cases managed from Sanity Studio.",
+    "Explore real before-and-after dental cases from LUDent Dental Clinic.",
 };
 
 export const revalidate = 60;

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ChevronRight, Instagram } from "lucide-react";
 import Image from "next/image";
@@ -5,6 +6,12 @@ import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { DoctorCard } from "@/components/doctor-card";
 import { HeroSectionWithOverlay } from "@/components/hero-section-with-overlay";
+
+export const metadata: Metadata = {
+  title: "Our Doctors | LUDent",
+  description:
+    "Meet Dr. Arlind Ramadani and Dr. Olta Kastrati, the dentists behind LUDent Dental Clinic.",
+};
 
 export default function DoctorsPage() {
   return (

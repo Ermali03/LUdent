@@ -23,7 +23,6 @@ export function Footer() {
             className="object-cover"
           />
           <div className="absolute inset-0 bg-teal-900/60"></div>
-          <div className="absolute inset-0 bg-[url('/images/pattern.png')] opacity-10"></div>
         </div>
         <div className="container mx-auto px-4 md:px-6 relative z-10">
           <div className="max-w-3xl mx-auto text-center space-y-6">
@@ -97,7 +96,12 @@ export function Footer() {
 
               <div className="flex items-start space-x-3">
                 <Phone className="h-5 w-5 text-teal-500 mt-0.5 flex-shrink-0" />
-                <span className="text-gray-400">+383 44 900 110</span>
+                <a
+                  href="tel:+38344900110"
+                  className="text-gray-400 hover:text-teal-600 transition-colors"
+                >
+                  +383 44 900 110
+                </a>
               </div>
               <div className="flex items-start space-x-3">
                 <Mail className="h-5 w-5 text-teal-500 mt-0.5 flex-shrink-0" />

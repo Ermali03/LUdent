@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -5,6 +6,12 @@ import { BookConsultation } from "@/components/book-consultation";
 import { ServiceCard } from "@/components/service-card";
 import { HeroSectionWithOverlay } from "@/components/hero-section-with-overlay";
 import { Button } from "@/components/ui/button";
+
+export const metadata: Metadata = {
+  title: "Dental Services | LUDent",
+  description:
+    "Dental implants, veneers, orthodontics, zirkon crowns, whitening, fillers, botox and more at LUDent Dental Clinic.",
+};
 
 export default function ServicesPage() {
   return (

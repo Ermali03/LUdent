@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 
@@ -8,6 +9,27 @@ interface ServicePageProps {
   params: Promise<{
     service: string;
   }>;
+}
+
+export async function generateMetadata({
+  params,
+}: ServicePageProps): Promise<Metadata> {
+  const { service } = await params;
+  const serviceData = getServiceData(service);
+
+  if (!serviceData) {
+    return { title: "Service Not Found | LUDent", robots: { index: false } };
+  }
+
+  // Page titles are stored in capitals, e.g. "DENTAL IMPLANTS"
+  const title = serviceData.title
+    .toLowerCase()
+    .replace(/\b[a-z]/g, (letter) => letter.toUpperCase());
+
+  return {
+    title: `${title} | LUDent`,
+    description: serviceData.shortDescription,
+  };
 }
 
 export default async function ServicePage({ params }: ServicePageProps) {
