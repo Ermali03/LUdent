@@ -28,7 +28,6 @@ export function HeroSectionWithOverlay({
       <div className="absolute inset-0">
         <Image src={imageSrc || "/placeholder.svg"} alt={title} fill className="object-cover" priority />
         <div className="absolute inset-0 bg-teal-900/70"></div>
-        <div className="absolute inset-0 bg-[url('/images/pattern.png')] opacity-10"></div>
       </div>
 
       <div className="container mx-auto px-4 md:px-6 py-24 relative z-10">

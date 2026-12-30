@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 import { HeroSectionWithOverlay } from "@/components/hero-section-with-overlay";
 import { CalendlyWidget } from "@/components/calendly-widget"; // Import the CalendlyWidget
+
+export const metadata: Metadata = {
+  title: "Book an Appointment | LUDent",
+  description:
+    "Book your appointment online at LUDent Dental Clinic and take the first step towards a healthier, more beautiful smile.",
+};
 
 export default function AppointmentPage() {
   return (
